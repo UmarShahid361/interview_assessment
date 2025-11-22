@@ -1,4 +1,4 @@
-# 📚 Book Review Service
+# 📚 Interview Assessment
 
 A modern full-stack web application for browsing books and submitting reviews. Built with **Node.js**, **Express**, **MongoDB**, and **React** with a focus on clean architecture and exceptional user experience.
 
@@ -358,25 +358,32 @@ GET /api/books/:bookId/reviews
 
 ## 📸 Screenshots
 
-### Books List View
-*Browse through available books with ratings and reviews*
-
-![Books Page](./screenshots/books-list.png)
-
 ### Book Details & Reviews
 *View comprehensive book information and user reviews*
 
-![Book Details](./screenshots/book-details.png)
+![Book Details](./Books-View.png)
 
 ### Add Review Modal
 *Submit your review with rating and comments*
 
-![Add Review](./screenshots/add-review.png)
+![Add Review](./Review.png)
 
 ### Search & Sorting
 *Find books quickly with search and sorting options*
 
-![Search & Sort](./screenshots/search-sort.png)
+![Search & Sort](./Searching.png)
+
+### Add Books
+*Create books*
+
+![Books Addition](./Add-Book.png)
+
+### Error Handling
+*When server is not functioning the app is not crashing*
+
+![Error Handling](./Errorhandling.png)
+
+
 
 ---
 
